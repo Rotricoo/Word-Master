@@ -1,109 +1,26 @@
 # Word Master
 
-A Wordle-inspired browser game built with Vanilla JavaScript, SCSS, BEM methodology, and a modular architecture.
+A Wordle-inspired browser game. Guess a five-letter word in six attempts, with optional hints depending on the difficulty.
 
-## About This Project
+**[Play the live demo](https://rotricoo.github.io/Word-Master/)**
 
-This project started as part of the [Complete Intro to Web Development](https://frontendmasters.com/courses/web-development-v3/) course by **Brian Holt** on Frontend Masters. While the course provided a solid foundation, I decided to expand significantly beyond the original requirements to explore more advanced web development techniques and create a polished, production-ready game. It evolved from a simple JavaScript exercise into a fully modular application featuring SCSS architecture, BEM methodology, responsive design, and multiple gameplay enhancements.
+## About the project
 
-## What I Learned
+I started Word Master as an exercise from Brian Holt’s [Complete Intro to Web Development](https://frontendmasters.com/courses/web-development-v3/) course on Frontend Masters. I expanded it to practise separating game logic, state and interface updates into JavaScript modules. I also organised the styles into SCSS partials using BEM.
 
-Throughout this project, I practiced and improved my skills in:
+## What to try
 
-- Modular JavaScript architecture
-- ES Modules
-- SCSS organization and partials
-- BEM naming methodology
-- DOM manipulation
-- Responsive design
-- UI/UX improvements
-- Git and GitHub workflows
+- **Easy:** Start with the first two letters revealed.
+- **Medium:** Start with the first letter revealed.
+- **Hard:** Play without hints.
+- Use the letter feedback to narrow down your guesses, try to beat your time, or switch between light and dark mode.
 
-## Live Demo
+The game uses an external API for word validation, so keep an internet connection when running it locally.
 
-https://rotricoo.github.io/Word-Master/
+## Tech stack
 
-## Game Features
+HTML · Vanilla JavaScript (ES modules) · SCSS with BEM
 
-- Multiple difficulty levels
-- Dynamic word hints
-- Timer system
-- Give Up feature
-- Light and Dark mode
-- Responsive design
-- Animated feedback messages
-- Loading states
-- Game result modal
+## Run locally
 
-### Core Gameplay
-
-- **Classic Wordle mechanics** with 5-letter words and 6 attempts
-- **Real-time word validation** using external API
-- **Visual feedback** with color-coded tiles (green/yellow/red)
-- **Smooth animations** for enhanced user experience
-
-### Difficulty Levels
-
-- **Easy Mode**: First 2 letters revealed as hints
-- **Medium Mode**: First letter revealed as hint
-- **Hard Mode**: No hints (classic Wordle experience)
-
-### UI/UX Enhancements
-
-- **Dark/Light Theme** with persistence
-- **Responsive Design** - Works perfectly on mobile and desktop
-- **Modern Modal System** instead of basic alerts
-- **Loading States** with blur effects
-
-## Technologies
-
-- HTML5
-- SCSS / SASS
-- Vanilla JavaScript (ES Modules)
-- BEM Methodology
-- Git & GitHub
-
-## Project Architecture
-
-The project follows a modular architecture:
-
-- game.js → core game logic
-- state.js → application state
-- level.js → difficulty management
-- modal.js → result modal
-- utilities.js → helper functions
-- domElements.js → DOM references
-
-### Styling Structure
-
-The project uses SCSS partials:
-
-- \_header.scss
-- \_scoreboard.scss
-- \_modal.scss
-- \_loading.scss
-- \_buttons.scss
-- \_tempMessage.scss
-
-## Design Decisions
-
-- **Added difficulty system** to make the game accessible for different skill levels
-- **Implemented theme switching** for better user preference support
-- **Created progressive letter discovery** to reduce frustration
-- **Built responsive design** for cross-device compatibility
-- **Added professional UI elements** like modals and loading states
-
-## Future Improvements
-
-Potential future improvements include:
-
-- Virtual keyboard
-- Improved accessibility
-- Additional game modes
-- Enhanced player statistics
-- Daily challenges
-- Vocabulary-learning mode
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
+From the project folder, run `python3 -m http.server 8000` and open `http://localhost:8000`. You can also serve the folder with VS Code Live Server.
